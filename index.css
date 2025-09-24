@@ -1,0 +1,48 @@
+/* index.css */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: url("background.jpg") no-repeat center center/cover;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* يوزع العناصر بين الأعلى والأسفل */
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.top-content h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+.download-btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  transition: 0.3s;
+  margin-bottom: 20px; /* شوية فراغ من أسفل */
+}
+
+.download-btn:hover {
+  background-color: #218838;
+}
